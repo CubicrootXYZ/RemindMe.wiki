@@ -1,7 +1,5 @@
 # End to end encryption
 
-**Be aware that end to end encryption (E2EE) is currently in BETA - you are informed that data losses or other unwanted issues might appear**
-
 ## Backing keys up
 
 It is quite essential to backup your key database in any case. If you lose the keys used for encryption chats might no longer work. 
