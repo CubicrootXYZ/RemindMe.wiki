@@ -1,4 +1,3 @@
-# End to end encryption
 
 ## Backing keys up
 
